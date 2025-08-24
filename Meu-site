@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cabelinho Grau</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: linear-gradient(-45deg, #833ab4, #fd1d1d, #fcb045, #ff6a00);
+      background-size: 400% 400%;
+      animation: gradient 12s ease infinite;
+      color: #fff;
+      text-align: center;
+    }
+
+    @keyframes gradient {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    .container {
+      max-width: 500px;
+      margin: auto;
+      padding: 40px 20px;
+    }
+
+    img {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      border: 3px solid #fff;
+      margin-bottom: 20px;
+      object-fit: cover;
+    }
+
+    h1 {
+      margin-bottom: 10px;
+      font-size: 28px;
+    }
+
+    p {
+      margin-bottom: 30px;
+      font-size: 16px;
+    }
+
+    a {
+      display: block;
+      text-decoration: none;
+      background: #fff;
+      color: #000;
+      padding: 14px;
+      margin: 12px 0;
+      border-radius: 30px;
+      font-weight: bold;
+      transition: 0.3s;
+      box-shadow: 0px 4px 10px rgba(0,0,0,0.2);
+    }
+
+    a:hover {
+      background: #000;
+      color: #fff;
+      transform: scale(1.05);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <!-- Troque este link abaixo pela URL da sua foto -->
+    <img src="foto.jpg" alt="Minha foto">
+    
+    <h1>Cabelinho Grau</h1>
+    <p>🌟 Bem-vindo(a) ao meu site! 🌟</p>
+    
+    <!-- Instagram -->
+    <a href="https://instagram.com/cabelinho.grau046" target="_blank">📷 Instagram</a>
+    
+    <!-- WhatsApp com mensagem automática -->
+    <a href="https://wa.me/5599984354107?text=Ol%C3%A1!%20Vim%20pelo%20seu%20site.%20Quero%20saber%20mais!" target="_blank">💬 WhatsApp</a>
+    
+    <!-- YouTube -->
+    <a href="https://youtube.com/@spraze_09" target="_blank">▶️ YouTube</a>
+  </div>
+</body>
+</html>
